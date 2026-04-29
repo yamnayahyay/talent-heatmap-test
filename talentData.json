@@ -1,0 +1,34 @@
+[
+  {
+    "city": "Karachi",
+    "lat": 24.8607,
+    "lng": 67.0011,
+    "role": "Data Engineer",
+    "seniority": "Senior",
+    "score": 78
+  },
+  {
+    "city": "Dubai",
+    "lat": 25.2048,
+    "lng": 55.2708,
+    "role": "Backend Engineer",
+    "seniority": "Mid",
+    "score": 82
+  },
+  {
+    "city": "Berlin",
+    "lat": 52.52,
+    "lng": 13.405,
+    "role": "AI Engineer",
+    "seniority": "Senior",
+    "score": 90
+  },
+  {
+    "city": "Toronto",
+    "lat": 43.65107,
+    "lng": -79.347015,
+    "role": "Frontend Engineer",
+    "seniority": "Junior",
+    "score": 70
+  }
+]
